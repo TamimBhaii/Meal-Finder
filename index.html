@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meal Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="title">🍽️ FoodDish</h1>
+
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search for a meal...">
+        <button id="search-btn">Search</button>
+    </div>
+
+    <div id="meal-list" class="meal-list"></div>
+
+    <div id="meal-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">×</span>
+            <div id="modal-details"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
